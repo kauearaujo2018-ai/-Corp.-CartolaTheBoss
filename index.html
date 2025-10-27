@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌐 Corp. CartolaTheBoss</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/4712/4712103.png">
+</head>
+<body>
+  <div class="background"></div>
+
+  <header class="fade-down">
+    <h1 class="glow">🌐 Corp. CartolaTheBoss</h1>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#comandos">Comandos</a>
+      <a href="#suporte">Suporte</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero fade-up">
+    <h2>Seu assistente inteligente para Discord!</h2>
+    <p>Moderação, economia, diversão e muito mais — tudo com o estilo CartolaTheBoss 😎</p>
+    <a href="https://discord.com/oauth2/authorize?client_id=SEU_CLIENT_ID_AQUI&scope=bot&permissions=8" class="botao">✨ Adicionar ao Discord</a>
+  </section>
+
+  <section id="sobre" class="content fade-up">
+    <h2>Sobre o Bot</h2>
+    <p>O <b>CartolaTheBoss</b> é um bot multifuncional criado para deixar seu servidor mais divertido e organizado!  
+    Inspirado na Loritta, ele traz um toque único com comandos de economia, interação, moderação e entretenimento.</p>
+  </section>
+
+  <section id="comandos" class="content fade-up">
+    <h2>Comandos Interativos</h2>
+    <div class="painel">
+      <button onclick="mostrarComando('ajuda')">/ajuda</button>
+      <button onclick="mostrarComando('perfil')">/perfil</button>
+      <button onclick="mostrarComando('rank')">/rank</button>
+      <button onclick="mostrarComando('moedas')">/moedas</button>
+    </div>
+    <div id="descricao-comando" class="descricao">
+      Clique em um comando para ver o que ele faz 💡
+    </div>
+  </section>
+
+  <section id="suporte" class="content fade-up">
+    <h2>Suporte</h2>
+    <p>Precisa de ajuda ou quer mandar sugestões? Junte-se ao nosso servidor de suporte 💬</p>
+    <a href="https://discord.gg/seu-servidor-aqui" class="botao">💙 Entrar no Suporte</a>
+  </section>
+
+  <footer class="fade-up">
+    <p>© 2025 🌐 Corp. CartolaTheBoss — Feito com 💙 e 💜</p>
+  </footer>
+
+  <script>
+    function mostrarComando(cmd) {
+      const descricao = {
+        ajuda: "📘 Mostra todos os comandos disponíveis e como usá-los.",
+        perfil: "👤 Exibe seu perfil de usuário com informações personalizadas.",
+        rank: "🏆 Mostra o ranking do servidor por XP, moedas ou outros sistemas.",
+        moedas: "💰 Consulte suas moedas virtuais e saldo atual."
+      };
+      document.getElementById('descricao-comando').innerHTML = descricao[cmd];
+    }
+  </script>
+</body>
+</html>
